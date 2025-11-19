@@ -1,0 +1,19 @@
+﻿@model Item;
+
+<h2 class="text-danger">Excluir Item</h2>
+<p>Tem certeza que deseja excluir o item abaixo?</p>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">
+            <strong>Quantidade:</strong> @Model.Quantity<br />
+            <strong>Descrição:</strong> @Model.Description
+        </p>
+    </div>
+</div>
+
+<a asp-action="ConfirmDelete" asp-route-id="@Model.Id"
+   class="btn btn-danger">Excluir</a>
+
+<a asp-action="Index" class="btn btn-secondary ms-2">Cancelar</a>
